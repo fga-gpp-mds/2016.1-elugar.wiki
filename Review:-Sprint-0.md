@@ -1,5 +1,7 @@
 # Sprint 0
 
+### Planejamento
+
 ### Objetivo Geral
 
 ### Papéis
@@ -14,3 +16,4 @@
 
 ### Qualidade de Código: Cobertura de Testes e Análise Estática
 
+### Postmortem
