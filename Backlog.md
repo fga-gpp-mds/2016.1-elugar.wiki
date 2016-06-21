@@ -2,19 +2,20 @@
 
 | ID  |          Nome                        | P  | Link                       | Status |
 |-----|--------------------------------------|----|----------------------------|--------|
-| #02 | Login de Usuário                     |    |                            | Feito  |
-| #03 | Ranking dos Atributos                |    |                            | Feito  |
-| #04 | Curtir Cidade                        |    |                            | Feito  |
-| #05 | Compartilhar Cidade                  |    |                            | Feito  |
+| #01 | Login de Usuário                     |    | https://github.com/mfurquim/eLugar/issues/2  | Feito  |
+| #02 | Ranking dos Atributos                |    | https://github.com/mfurquim/eLugar/issues/3  | Feito  |
+| #03 | Curtir Cidade                        |    | https://github.com/mfurquim/eLugar/issues/4  | Feito  |
+| #04 | Comentar Cidade                      |    | https://github.com/mfurquim/eLugar/issues/5  | Feito  |
+| #05 | Compartilhar Cidade                  |    | https://github.com/mfurquim/eLugar/issues/6  | Feito  |
 | #06 | Personalizar/Escolher Perfil         | 05 | https://github.com/mfurquim/eLugar/issues/10 |
 | #07 | Ter mais opções de cidade            | 05 | https://github.com/mfurquim/eLugar/issues/11 | Feito |
 | #08 | Enviar fotos de cidade               | 02 | https://github.com/mfurquim/eLugar/issues/12 |
-| #10 | Visualizar gráfico ao longo do tempo | 13 | https://github.com/mfurquim/eLugar/issues/13 |
-| #11 | Comparação de forma gráfica          | 13 | https://github.com/mfurquim/eLugar/issues/14 | 
-| #12 | Comparação de forma responsiva       | 01 | https://github.com/mfurquim/eLugar/issues/15 |
-| #13 | Mudar o efeito de hover das cidades  |    |                            | Feito  |
-| #14 | Atributos em contexto nacional       |    |      |
-| #15 | Recomendar cidades (ML)              | 40 | https://github.com/mfurquim/eLugar/issues/18 |
-| #16 | Visualizar temperatura média         | 08 | https://github.com/mfurquim/eLugar/issues/19 |
-| #17 | Ter mais atributos por cidade        | 20 | https://github.com/mfurquim/eLugar/issues/20 |
-| #18 | Gerar relatórios                     |    |                            | Feito  |
+| #09 | Visualizar gráfico ao longo do tempo | 13 | https://github.com/mfurquim/eLugar/issues/13 |
+| #10 | Comparação de forma gráfica          | 13 | https://github.com/mfurquim/eLugar/issues/14 | 
+| #11 | Comparação de forma responsiva       | 01 | https://github.com/mfurquim/eLugar/issues/15 |
+| #12 | Mudar o efeito de hover das cidades  |    | https://github.com/mfurquim/eLugar/issues/16 | Feito  |
+| #13 | Atributos em contexto nacional       |    | https://github.com/mfurquim/eLugar/issues/17 | Feito  |
+| #14 | Recomendar cidades (ML)              | 40 | https://github.com/mfurquim/eLugar/issues/18 |
+| #15 | Visualizar temperatura média         | 08 | https://github.com/mfurquim/eLugar/issues/19 |
+| #16 | Ter mais atributos por cidade        | 20 | https://github.com/mfurquim/eLugar/issues/20 |
+| #17 | Gerar relatórios                     |    | https://github.com/mfurquim/eLugar/issues/21 | Feito  |
