@@ -1,5 +1,3 @@
-### Backlog
-
 | ID  |          Nome                        | P  | Link                       | Status |
 |-----|--------------------------------------|----|----------------------------|--------|
 | #01 | Login de Usuário                     | 05 | https://github.com/mfurquim/eLugar/issues/2  | Feito  |
