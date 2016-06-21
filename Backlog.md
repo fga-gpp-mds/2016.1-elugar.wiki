@@ -19,10 +19,10 @@
 | #15 | Visualizar temperatura média         | 08 | https://github.com/mfurquim/eLugar/issues/19 |
 | #16 | Ter mais atributos por cidade        | 13 | https://github.com/mfurquim/eLugar/issues/20 |
 | #17 | Gerar relatórios                     | 05 | https://github.com/mfurquim/eLugar/issues/21 | Feito  |
-|-----|--------------------------------------|----|----------------------------|--------|
 
 Histórias Técnicas
 
 | ID  |          Nome                        | P  | Link                       | Status |
 |-----|--------------------------------------|----|----------------------------|--------|
 | #18 | Refatoração                          | 08 | https://github.com/mfurquim/eLugar/issues/26 | Feito  |
+| #19 | Criar critérios de aceitação para histórias | 02 | https://github.com/mfurquim/eLugar/issues/22 | Feito |
