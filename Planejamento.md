@@ -27,4 +27,4 @@
 | | [US 04](https://github.com/mfurquim/eLugar/issues/4) | [US 21](https://github.com/mfurquim/eLugar/issues/21) | [US 15](https://github.com/mfurquim/eLugar/issues/15) | [US 18](https://github.com/mfurquim/eLugar/issues/18) |
 | | [US 05](https://github.com/mfurquim/eLugar/issues/5) | [US 22](https://github.com/mfurquim/eLugar/issues/22) | [US 20](https://github.com/mfurquim/eLugar/issues/20) | [US 26](https://github.com/mfurquim/eLugar/issues/26) |
 | | [US 06](https://github.com/mfurquim/eLugar/issues/6) |                                                       |
-| **Total** | | | | |
+| **Total** | 17 pts | 12 pts | 40 pts | 47 pts |
