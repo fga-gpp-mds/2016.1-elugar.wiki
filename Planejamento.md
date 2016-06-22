@@ -9,6 +9,17 @@
 
 ## Planejamento da Segunda Release
 
+|          | Data de Início  | Data de Fim | Link |
+|----------|-----------------|-------------|------|
+| Sprint 0 | 17/05/2016      | 24/05/2016  |      |
+| Sprint 1 | 25/05/2016      | 31/05/2016  |      |
+| Sprint 2 | 01/06/2016      | 07/06/2016  |      |
+| Sprint 3 | 08/06/2016      | 14/06/2016  |      |
+| Sprint 4 | 15/06/2016      | 21/06/2016  |      |
+| "Gordura"| 21/06/2016      | 23/06/2016  |      |
+
+# Roadmap
+
 | Sprint 0 | Sprint 1  | Sprint 2 | Sprint 3 | Sprint 4 |
 |----------|-----------|----------|----------|----------|
 | | [US 02](https://github.com/mfurquim/eLugar/issues/2) | [US 16](https://github.com/mfurquim/eLugar/issues/16) | [US 10](https://github.com/mfurquim/eLugar/issues/10) | [US 11](https://github.com/mfurquim/eLugar/issues/11) |
