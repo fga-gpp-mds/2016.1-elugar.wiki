@@ -30,7 +30,7 @@ A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de de
 
 ### Burndown
 
-![Burndown da Sprint 1](http://imgur.com/kIoV0oI)
+![Burndown da Sprint 1](http://lappis.unb.br/redmine/attachments/download/4227/Screen%20Shot%202016-06-22%20at%209.50.11%20PM.png)
 
 ### Custos
 
