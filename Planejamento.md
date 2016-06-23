@@ -4,7 +4,8 @@
 |---------------|---------------------|-------------|
 | Scrum Master  | Acompanhar o desenvolvimento do projeto e a equipe de forma a garantir o sucesso do eLugar e do planejamento previsto | Prazos, Conflitos, Comunicação, Reuniões |
 | Product Owner | Acompanhar o desenvolvimento do produto e garantir que o eLugar se mantenha de forma a alcançar o produto idealizado e planejado | Pull Requests, Testes, Tarefas/Histórias |
-| Tracker       | Acompanhar o desenvolvimento do produto de forma a garantir alta qualidade e performance para o eLugar | Métricas de Qualidade de Código, EVM, Burndown, Custos |
+| Tracker Tempo | Acompanhar o desenvolvimento do produto de forma a garantir performance para o eLugar | EVM, Burndown, Custos |
+| Tracker Qualidade | Acompanhar o desenvolvimento do produto de forma a garantir alta qualidade o eLugar | Métricas de Qualidade de Código |
 | Desenvolvedor | Desenvolver o código do eLugar conforme planejamento | Codificação |
 
 ## Planejamento da Segunda Release
