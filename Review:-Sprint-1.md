@@ -14,8 +14,8 @@ A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de de
 
 ### Histórias de Usuário
 
-| Sprint 00|  |  |  |    |
-|----------|-----------------|-------------|------|-------|
+| Sprint 00|  |  |  |  |
+|----------|--|--|--|--|
 | [US 02](https://github.com/mfurquim/eLugar/issues/2) | [US 03](https://github.com/mfurquim/eLugar/issues/3) | [US 04](https://github.com/mfurquim/eLugar/issues/4) | [US 05](https://github.com/mfurquim/eLugar/issues/5)     | [US 06](https://github.com/mfurquim/eLugar/issues/6) |
 
 
