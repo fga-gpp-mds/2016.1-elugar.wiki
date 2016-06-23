@@ -34,6 +34,12 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 
 ### Velocity
 
+### EVM
+
+| Sprint | PP | PC | PA | acumPP | RPC | PPC | APC |
+|--------|----|----|----|--------|-----|-----|-----|
+| Sprint 4 | 47 | 51 | 04 | 116| 101| 87.88% | 76.52% |
+
 ### Cobertura de Testes 
 
 ### Análise Estática
