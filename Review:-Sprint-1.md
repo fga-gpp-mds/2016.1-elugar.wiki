@@ -36,6 +36,13 @@ A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de de
 
 ### Velocity
 
+### EVM
+
+| Sprint | PP | PC | PA | acumPP | RPC | PPC | APC |
+|--------|----|----|----|--------|-----|-----|-----|
+| Sprint 0 | 00 | 00 | 00 | 00 | 00 | 00.00% | 00.00% |
+
+
 ### Cobertura de Testes 
 
 ### Análise Estática
