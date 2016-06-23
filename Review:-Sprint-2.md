@@ -1,17 +1,40 @@
 ### Planejamento
 
+|          | Data de Início  | Data de Fim |
+|----------|-----------------|-------------|
+| Sprint 2 | 01/06/2016      | 07/06/2016  |
+
 ### Objetivo Geral
 
-### Papéis
+A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acreditamos que serão de maior valor para o usuário, como ter uma visualização dos atributos em contexto nacional e gerar relatórios sobre cidades. Também definiremos os critérios de aceitação para as histórias e adicionar um efeito de hover, que futuramente poderá ser usado para exibir informações.
 
 ### Histórias de Usuário
 
-### Pareamento
+| Histórias | Pontos |
+|----------|----|
+| [US 16](https://github.com/mfurquim/eLugar/issues/2) | **5** 
+| [US 17](https://github.com/mfurquim/eLugar/issues/3) | **3** 
+| [US 21](https://github.com/mfurquim/eLugar/issues/4) | **2**
+| [US 22](https://github.com/mfurquim/eLugar/issues/5) | **5**
+| **Total**                                            | **15** |
 
 ### Reuniões
 
-### Desempenho: Custos, Burndown e Velocity
+### Papéis
 
-### Qualidade de Código: Cobertura de Testes e Análise Estática
+| Scrum Master | Product Owner | Tracker | Developers |
+|--------------|---------------|---------|------------|
+
+### Pareamento
+
+### Burndown
+
+### Custos
+
+### Velocity
+
+### Cobertura de Testes 
+
+### Análise Estática
 
 ### Postmortem
