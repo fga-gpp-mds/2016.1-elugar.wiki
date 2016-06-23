@@ -71,6 +71,10 @@ Faltas: Eduardo, Marcos e M. Furquim
 
 ## Sprint 4
 
+### 14/06, ter (17h30 ~ 18h30)
+- Explicação de _Machine Learning_
+- Backlog da sprint
+
 ### 20/06, seg (12h10 ~ 12h20)
 Faltas: Bruno, Caio, Eduardo e Mateus A.
 
