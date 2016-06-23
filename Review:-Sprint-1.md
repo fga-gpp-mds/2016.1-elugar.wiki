@@ -44,7 +44,8 @@ A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de de
 
 | Sprint | PP | PC | PA | acumPP | RPC | PPC | APC |
 |--------|----|----|----|--------|-----|-----|-----|
-| Sprint 0 | 00 | 00 | 00 | 00 | 00 | 00.00% | 00.00% |
+| Sprint 0 | 0 | 0 | 0 | 0 | 0 | 0.00% | 0.00% |
+| Sprint 1 | 17 | 9 | -8 | 17 | 9 | 12,88% | 6,82% |
 
 
 ### Cobertura de Testes 
