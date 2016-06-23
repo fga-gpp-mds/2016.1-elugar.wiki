@@ -36,6 +36,12 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 
 ### Velocity
 
+### EVM
+
+| Sprint | PP | PC | PA | acumPP | RPC | PPC | APC |
+|--------|----|----|----|--------|-----|-----|-----|
+| Sprint 3 | 40 | 21 | -19| 69 | 50 | 52.27% | 37.88% |
+
 ### Cobertura de Testes 
 
 ### Análise Estática
