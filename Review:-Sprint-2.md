@@ -45,6 +45,8 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 
 | Sprint | PP | PC | PA | acumPP | RPC | PPC | APC |
 |--------|----|----|----|--------|-----|-----|-----|
+| Sprint 0 | 0 | 0 | 0 | 0 | 0 | 0.00% | 0.00% |
+| Sprint 1 | 17 | 9 | -8 | 17 | 9 | 12,88% | 6,82% |
 | Sprint 2 | 12 | 20 | 08 | 29 | 29 | 21.97% | 21.97% |
 
 ### Cobertura de Testes 
