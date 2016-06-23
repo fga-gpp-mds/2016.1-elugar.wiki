@@ -12,10 +12,10 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 
 | Histórias | Pontos |
 |----------|----|
-| [US 16](https://github.com/mfurquim/eLugar/issues/2) | **5** 
-| [US 17](https://github.com/mfurquim/eLugar/issues/3) | **3** 
-| [US 21](https://github.com/mfurquim/eLugar/issues/4) | **2**
-| [US 22](https://github.com/mfurquim/eLugar/issues/5) | **5**
+| [US 16](https://github.com/mfurquim/eLugar/issues/16) | **5** 
+| [US 17](https://github.com/mfurquim/eLugar/issues/17) | **3** 
+| [US 21](https://github.com/mfurquim/eLugar/issues/21) | **2**
+| [US 22](https://github.com/mfurquim/eLugar/issues/22) | **5**
 | **Total**                                            | **15** |
 
 ### Reuniões
