@@ -46,7 +46,7 @@ rails server
 
 Pronto! Agora o eLugar provavelmente estará acessível pelo endereço http://localhost:3000. Qualquer dúvida ou problema não hesite em nos procurar pelo GitHub ou via email, os contatos de todos os membros da equipe estão listados ao fim dessa página.
 
-## Quem fez o eLugar?
+## Quem criou o eLugar?
 
 Alunos do curso de Engenharia de Software da Universidade de Brasilia.
 
