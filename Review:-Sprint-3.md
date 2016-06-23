@@ -47,6 +47,9 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 
 | Sprint | PP | PC | PA | acumPP | RPC | PPC | APC |
 |--------|----|----|----|--------|-----|-----|-----|
+| Sprint 0 | 0 | 0 | 0 | 0 | 0 | 0.00% | 0.00% |
+| Sprint 1 | 17 | 9 | -8 | 17 | 9 | 12,88% | 6,82% |
+| Sprint 2 | 12 | 20 | 08 | 29 | 29 | 21.97% | 21.97% |
 | Sprint 3 | 40 | 21 | -19| 69 | 50 | 52.27% | 37.88% |
 
 ### Cobertura de Testes 
