@@ -14,11 +14,37 @@ Algumas issues estão listadas no repositório, acreditamos que um gráfico para
 
 ## Como instalar o eLugar no meu computador?
 
-O primeiro passo é fazer o download do código. Você pode fazer o download do ZIP dele [aqui](https://github.com/mfurquim/eLugar/archive/master.zip) mas recomendamos que você clone o repositório com o seguinte comando dentro da página em que você gostaria que o projeto fosse armazenado:
+O primeiro passo é fazer o download do código. Você pode fazer o download do ZIP dele [aqui](https://github.com/mfurquim/eLugar/archive/master.zip) mas recomendamos que você clone o repositório com o seguinte comando dentro da página em que você gostaria que o projeto fosse armazenado pelo Terminal:
 
 ```
 git clone git@github.com:mfurquim/eLugar.git
 ```
+
+Para o próximo passo vamos precisar do Ruby, Ruby on Rails e Bundler instalados. Se você não possuir algum deles, clique [aqui](http://railsinstaller.org/en). Feito isso, precisamos instalar todas as dependências que o eLugar requer. Para isso execute o seguinte comando:
+
+```
+bundle install
+```
+
+Estamos quase lá, agora precisamos preparar o banco de dados do eLugar. Portanto, execute o seguinte comando para criar as tabelas necessárias:
+
+```
+rake db:migrate
+```
+
+Se você quiser que cerca de 5000 municípios do Brasil estejam disponíveis para fins de teste, recomendamos o seguinte comando (dependendo do seu computador é comum que demore entre 5 e 20 minutos, então não se desespere):
+
+```
+rake db:seed
+```
+
+Estamos quase lá! Agora basta ativar o servidor local com o seguinte comando:
+
+```
+rails server
+```
+
+Pronto! Agora o eLugar provavelmente estará acessível pelo endereço http://localhost:3000. Qualquer dúvida ou problema não hesite em nos procurar pelo GitHub ou via email, os contatos de todos os membros da equipe estão listados ao fim dessa página.
 
 ## Quem fez o eLugar?
 
