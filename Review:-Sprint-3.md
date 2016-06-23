@@ -36,6 +36,9 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 
 | Sprint | AC | EV | acumPV | acumAC | acumEV | CPI | SPI |
 |--------|----|----|----|--------|-----|-----|-----|
+| Sprint 0 | R$ 0,00 | R$ 0,00 | R$ 0,00 | R$ 0,00 | - | - |
+| Sprint 1 | R$ 4.061,53 | R$ 2.319,22 | R$ 4.315,37 | R$ 4.061,53 | R$ 2.319,22 | 0,57 | 0,54 |
+| Sprint 2 | R$ 4.569,22 | R$ 5.153,83 | R$ 7.361,52 | R$ 8.630,74 | R$ 7.473,05 | 0,87 | 1,02 |
 | Sprint 3 | R$ 5.330,75 | R$ 5.411,52 | R$ 17.515,33 | R$ 13.961,50 | R$ 12.884,58 | 0,92 | 0,74 |
 
 ### Velocity
