@@ -8,10 +8,6 @@
 
 A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de desenvolvimento. As histórias se concentraram em criar o sistema de login, integrar o eLugar com o Facebook e criar a funcionalidade de Ranking de cidades do eLugar. Como boa parte da equipe de GPP não possuía experiência com Rails e poucos da equipe do eLugar haviam experiência com TDD em Rails optamos por menos pontos para a primeira Sprint.
 
-### Papéis
-
-
-
 ### Histórias de Usuário
 
 | Histórias | Pontos |
@@ -23,12 +19,23 @@ A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de de
 | [US 06](https://github.com/mfurquim/eLugar/issues/6) | **2**
 | **Total**                                            | **17** |
 
-### Pareamento
-
 ### Reuniões
 
-### Desempenho: Custos, Burndown e Velocity
+### Papéis
 
-### Qualidade de Código: Cobertura de Testes e Análise Estática
+| Scrum Master | Product Owner | Tracker | Developers |
+|--------------|---------------|---------|------------|
+
+### Pareamento
+
+### Burndown
+
+### Custos
+
+### Velocity
+
+### Cobertura de Testes 
+
+### Análise Estática
 
 ### Postmortem
