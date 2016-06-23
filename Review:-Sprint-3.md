@@ -30,6 +30,8 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 
 ### Burndown
 
+![Burndown da Sprint 3](http://lappis.unb.br/redmine/attachments/download/4225/Screen%20Shot%202016-06-22%20at%2010.20.16%20PM.png)
+
 ### Custos
 
 ### Velocity
