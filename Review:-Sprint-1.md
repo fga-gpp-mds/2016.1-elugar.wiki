@@ -34,6 +34,10 @@ A Sprint 1 tem como objetivo conhecer a capacidade de produção da equipe de de
 
 ### Custos
 
+| Sprint | AC | EV | acumPV | acumAC | acumEV | CPI | SPI |
+|--------|----|----|----|--------|-----|-----|-----|
+| Sprint 1 | R$ 4.061,53 | R$ 2.319,22 | R$ 4.315,37 | R$ 4.061,53 | R$ 2.319,22 | 0,57 | 0,54 |
+
 ### Velocity
 
 ### EVM
