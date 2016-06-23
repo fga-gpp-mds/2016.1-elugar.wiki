@@ -28,7 +28,7 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 
 ### Burndown
 
-![Burndown da Sprint 4](http://lappis.unb.br/redmine/attachments/download/4224/Screen%20Shot%202016-06-22%20at%2010.20.09%20PM.png)
+![Burndown da Sprint 4](http://lappis.unb.br/redmine/attachments/download/4225/Screen%20Shot%202016-06-22%20at%2010.20.16%20PM.png)
 
 ### Custos
 
