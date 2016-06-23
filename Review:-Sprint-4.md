@@ -32,6 +32,10 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 
 ### Custos
 
+| Sprint | AC | EV | acumPV | acumAC | acumEV | CPI | SPI |
+|--------|----|----|----|--------|-----|-----|-----|
+| Sprint 4 | R$ 12.946,11 | R$ 13.142,27 | R$ 29.446,06 | R$ 26.907,61 | R$ 26.026,84 | 0,97 | 0,88 |
+
 ### Velocity
 
 ### EVM
