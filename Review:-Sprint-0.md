@@ -22,14 +22,26 @@ Não foi feito pareamento na Sprint 0.
 
 ### Reuniões
 
-### Desempenho: Custos, Burndown e Velocity
+**17/05 - 16h40 ~ 17h10**:
+     - Dojo
+     - Teste
+     - Cucumber
+Faltas: Eduardo, Mateus A.
 
-### Cobertura de Testes 
+**19/05 - (17h30 ~ 20h00):
+     - Design do Kanban
+     - Aumento do Escopo
+     - Análise de Complexidade X Valor Agregado
+Faltas: Eduardo
 
-### Análise Estática
-
-![Stats da Sprint 0](http://lappis.unb.br/redmine/attachments/download/4268/stats_sprint_0.png)
-
-![Rubocop da Sprint 0](http://lappis.unb.br/redmine/attachments/download/4263/rubocop_sprint_0.png)
+**19/05 - (17h30 ~ 20h00):
+     - Definição do início de cada sprint(terças-feiras)
+     - Políticas de branch(uma para cada tarefa)
+     - Uso do WakaTime para controle de tempo
+Faltas: Eduardo, Mateus A.
 
 ### Postmortem
+
+***Bom:***
+***Ruim:***
+***Aprendizado:***
