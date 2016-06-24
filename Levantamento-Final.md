@@ -2,15 +2,17 @@
 
 ![](http://lappis.unb.br/redmine/attachments/download/4229/Screen%20Shot%202016-06-23%20at%202.17.58%20AM.png)
 
-(**Glossário:** PV - Valor Planejado; AC - Custo Atual; EV - Valor Agregado)
+(**Glossário:** _PV_ - Valor Planejado; _AC_ - Custo Atual; _EV_ - Valor Agregado)
 
 
 ### Variação de Desempenho, Prazo e Custo
 
 ![](http://lappis.unb.br/redmine/attachments/download/4228/Screen%20Shot%202016-06-23%20at%202.17.50%20AM.png)
 
-(**Glossário:** CPI - Índice de Performance de Custo SPI - Índice de Performance Planejado)
+(**Glossário:** _CPI_ - Índice de Performance de Custo; _SPI_ - Índice de Performance Planejado)
 
-### Burndown
+### Burndown da Release
 
-![](http://lappis.unb.br/redmine/attachments/download/4285/Screen%20Shot%202016-06-23%20at%2011.27.23%20PM.png)
+![](http://www.lappis.unb.br/redmine/attachments/download/4284/Selection_056.png)
+
+(**Glossário:** _Mean_ - Média para entregar 100% do projeto; _Planejados_ - Pontos planejados das sprints; _Concluídos_ - Pontos concluídos das sprints)
