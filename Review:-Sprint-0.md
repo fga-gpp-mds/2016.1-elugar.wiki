@@ -40,8 +40,5 @@ Faltas: Eduardo, Mateus A.
 - Compartilhar wakatime para contar horas trabalhadas
 
 
-### Postmortem
-
-***Bom:***  
-***Ruim:***  
-***Aprendizado:***
+### Retrospectiva
+Não houve retrospectiva para de Planejamento
