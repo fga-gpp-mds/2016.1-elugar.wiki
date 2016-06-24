@@ -81,7 +81,7 @@ Excluindo a Sprint 0 que não houve codificação, temos (9+20)/2, resultando no
 
 ![Rubocop da Sprint 2](http://lappis.unb.br/redmine/attachments/download/4265/rubocop_sprint_2.png)
 
-### Postmortem
+### Retrospectiva
 #### Bom:
 - Terminar histórias
 - MDS Fluida
