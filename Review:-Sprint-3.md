@@ -80,7 +80,7 @@ Excluindo a Sprint 0 que não houve codificação, temos (9+20+21)/3, resultando
 
 ![Rubocop da Sprint 3](http://lappis.unb.br/redmine/attachments/download/4266/rubocop_sprint_3.png)
 
-### Postmortem
+### Retrospectiva
 #### Bom:
 - Refatoração Pareada
 - Métrica que mostra trabalho no GitHub
