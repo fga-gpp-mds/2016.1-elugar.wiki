@@ -70,6 +70,8 @@ Excluindo a Sprint 0 que não houve codificação, temos 9/1, resultando no velo
 
 ### Cobertura de Testes 
 
+![Cobertura de Testes[(http://lappis.unb.br/redmine/attachments/download/4277/cobertura_sprints.png)
+
 ### Análise Estática
 
 ![Stats da Sprint 1](http://lappis.unb.br/redmine/attachments/download/4269/stats_sprint_1.png)
