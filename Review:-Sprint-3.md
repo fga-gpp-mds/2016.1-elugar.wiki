@@ -81,3 +81,25 @@ Excluindo a Sprint 0 que não houve codificação, temos (9+20+21)/3, resultando
 ![Rubocop da Sprint 3](http://lappis.unb.br/redmine/attachments/download/4266/rubocop_sprint_3.png)
 
 ### Postmortem
+#### Bom:
+- Refatoração Pareada
+- Métrica que mostra trabalho no GitHub
+- Aumento de produtividade
+- Conhecimento em JS
+
+#### Ruim:
+- Risco de não terminar as issues
+- Conflito entre membros
+- Gráfico Teia
+- Estória mal elaborada
+- Doenças
+- Testes
+
+#### A Melhorar: 
+- Maior empenho
+- TDD
+- Ajeitar conflitos de PR
+- Concluir mais pontos
+- Subir cobertura de código
+- Tentar começar a codificar mais cedo
+- Deixar o pessoal de lado
