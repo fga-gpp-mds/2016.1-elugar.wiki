@@ -55,6 +55,8 @@ Excluindo a Sprint 0 que não houve codificação, temos (9+20+21)/3, resultando
 
 ### Cobertura de Testes 
 
+![](http://lappis.unb.br/redmine/attachments/download/4277/cobertura_sprints.png)
+
 ### Análise Estática
 
 ![Stats da Sprint 3](http://lappis.unb.br/redmine/attachments/download/4271/stats_sprint_3.png)
