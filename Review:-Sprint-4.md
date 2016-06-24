@@ -56,4 +56,8 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 
 ### Análise Estática
 
+![Stats da Sprint 4](http://lappis.unb.br/redmine/attachments/download/4272/stats_sprint_4.png)
+
+![Rubocop da Sprint 4](http://lappis.unb.br/redmine/attachments/download/4267/rubocop_sprint_4.png)
+
 ### Postmortem

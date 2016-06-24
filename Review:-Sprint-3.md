@@ -56,4 +56,8 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 
 ### Análise Estática
 
+![Stats da Sprint 3](http://lappis.unb.br/redmine/attachments/download/4271/stats_sprint_3.png)
+
+![Rubocop da Sprint 3](http://lappis.unb.br/redmine/attachments/download/4266/rubocop_sprint_3.png)
+
 ### Postmortem

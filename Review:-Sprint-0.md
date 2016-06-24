@@ -24,6 +24,12 @@ Não foi feito pareamento na Sprint 0.
 
 ### Desempenho: Custos, Burndown e Velocity
 
-### Qualidade de Código: Cobertura de Testes e Análise Estática
+### Cobertura de Testes 
+
+### Análise Estática
+
+![Stats da Sprint 0](http://lappis.unb.br/redmine/attachments/download/4268/stats_sprint_0.png)
+
+![Rubocop da Sprint 0](http://lappis.unb.br/redmine/attachments/download/4263/rubocop_sprint_0.png)
 
 ### Postmortem

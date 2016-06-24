@@ -53,4 +53,8 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 
 ### Análise Estática
 
+![Stats da Sprint 2](http://lappis.unb.br/redmine/attachments/download/4270/stats_sprint_2.png)
+
+![Rubocop da Sprint 2](http://lappis.unb.br/redmine/attachments/download/4265/rubocop_sprint_2.png)
+
 ### Postmortem

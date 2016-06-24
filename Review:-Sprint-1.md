@@ -71,4 +71,8 @@ Presença: Felipe, Harrison e M. Furquim
 
 ### Análise Estática
 
+![Stats da Sprint 1](http://lappis.unb.br/redmine/attachments/download/4269/stats_sprint_1.png)
+
+![Rubocop da Sprint 1](http://lappis.unb.br/redmine/attachments/download/4264/rubocop_sprint_1.png)
+
 ### Postmortem
