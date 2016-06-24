@@ -21,27 +21,27 @@ Foram planejadas 17 Histórias de Usuário para a Release 02, todas estão descr
 Não foi feito pareamento na Sprint 0.
 
 ### Reuniões
-
-**17/05 - 16h40 ~ 17h10**:
-     - Dojo
-     - Teste
-     - Cucumber
+#### 17/05, ter (16h40 ~ 17h10)
 Faltas: Eduardo, Mateus A.
+- Dojo
+- Teste
+- Cucumber
 
-**19/05 - (17h30 ~ 20h00):
-     - Design do Kanban
-     - Aumento do Escopo
-     - Análise de Complexidade X Valor Agregado
+#### 19/05, qui (17h30 ~ 20h00)
 Faltas: Eduardo
+- Design dos kanban
+- Aumento do escopo
+- Análise Complexidade X Valor Agregado
 
-**19/05 - (17h30 ~ 20h00):
-     - Definição do início de cada sprint(terças-feiras)
-     - Políticas de branch(uma para cada tarefa)
-     - Uso do WakaTime para controle de tempo
+#### 23/05, seg (12h00 ~ 12h20)
 Faltas: Eduardo, Mateus A.
+- Definição do início da sprint: terças-feira
+- Política de branch: Uma branch por tarefa
+- Compartilhar wakatime para contar horas trabalhadas
+
 
 ### Postmortem
 
-***Bom:***
-***Ruim:***
+***Bom:***  
+***Ruim:***  
 ***Aprendizado:***
