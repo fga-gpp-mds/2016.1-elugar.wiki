@@ -79,4 +79,5 @@ Excluindo a Sprint 0 que não houve codificação, temos (9+20+21+51)/4, resulta
 
 ![Rubocop da Sprint 4](http://lappis.unb.br/redmine/attachments/download/4267/rubocop_sprint_4.png)
 
-### Postmortem
+### Retrospectiva
+Não houve retrospectiva nesta última sprint
