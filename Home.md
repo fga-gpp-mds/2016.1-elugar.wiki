@@ -61,4 +61,4 @@ Pronto! Agora o eLugar provavelmente estará acessível pelo endereço http://lo
 | Marcos Diego | marcos.dsg91@gmail.com |
 | Willian Gulgielmin | gulgielmin.w@gmail.com |
 
-Ps. todos são alunos do curso de Engenharia de Software da Universidade de Matéria e o eLugar foi fruto das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios sob tutoria da Professora Carla Rocha.
+Ps. todos são alunos do curso de Engenharia de Software da Universidade de Brasília e o eLugar foi fruto das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios sob tutoria da Professora Carla Rocha.
