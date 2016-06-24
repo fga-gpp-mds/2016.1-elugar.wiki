@@ -21,8 +21,10 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 
 ### Papéis
 
-| Scrum Master | Product Owner | Tracker | Developers |
-|--------------|---------------|---------|------------|
+| Scrum Master | Product Owner | Tracker Qualidade| Tracker Tempo| Developers |
+|--------------|---------------|------------------|--------------|------------|
+|Mateus Furquim| Eduardo Castro| Marcos Diego     | Bruno Amorim | MDS |
+
 
 ### Pareamento
 

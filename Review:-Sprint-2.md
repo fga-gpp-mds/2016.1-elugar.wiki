@@ -22,8 +22,9 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 
 ### Papéis
 
-| Scrum Master | Product Owner | Tracker | Developers |
-|--------------|---------------|---------|------------|
+| Scrum Master | Product Owner | Tracker Qualidade| Tracker Tempo| Developers |
+|--------------|---------------|------------------|--------------|------------|
+|Mateus Furquim| Eduardo Castro| Marcos Diego     | Bruno Amorim | MDS |
 
 ### Pareamento
 

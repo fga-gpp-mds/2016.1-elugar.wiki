@@ -23,8 +23,9 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 
 ### Papéis
 
-| Scrum Master | Product Owner | Tracker | Developers |
-|--------------|---------------|---------|------------|
+| Scrum Master | Product Owner | Tracker Qualidade| Tracker Tempo| Developers |
+|--------------|---------------|------------------|--------------|------------|
+|Mateus Furquim| Eduardo Castro| Marcos Diego     | Bruno Amorim | MDS |
 
 ### Pareamento
 
