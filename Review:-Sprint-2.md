@@ -40,6 +40,7 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 | Sprint 2 | R$ 4.569,22 | R$ 5.153,83 | R$ 7.361,52 | R$ 8.630,74 | R$ 7.473,05 | 0,87 | 1,02 |
 
 ### Velocity
+Excluindo a Sprint 0 que não houve codificação, temos (9+20)/2, resultando no velocity = 14.5.
 
 ### EVM
 

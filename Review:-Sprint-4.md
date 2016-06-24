@@ -41,6 +41,7 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 | Sprint 4 | R$ 12.946,11 | R$ 13.142,27 | R$ 29.446,06 | R$ 26.907,61 | R$ 26.026,84 | 0,97 | 0,88 |
 
 ### Velocity
+Excluindo a Sprint 0 que não houve codificação, temos (9+20+21+51)/4, resultando no velocity = 25.25.
 
 ### EVM
 

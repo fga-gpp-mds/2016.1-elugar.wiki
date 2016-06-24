@@ -58,6 +58,7 @@ Presença: Felipe, Harrison e M. Furquim
 | Sprint 1 | R$ 4.061,53 | R$ 2.319,22 | R$ 4.315,37 | R$ 4.061,53 | R$ 2.319,22 | 0,57 | 0,54 |
 
 ### Velocity
+Excluindo a Sprint 0 que não houve codificação, temos 9/1, resultando no velocity = 9.
 
 ### EVM
 

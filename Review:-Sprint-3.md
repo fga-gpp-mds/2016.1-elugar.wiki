@@ -42,6 +42,7 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 | Sprint 3 | R$ 5.330,75 | R$ 5.411,52 | R$ 17.515,33 | R$ 13.961,50 | R$ 12.884,58 | 0,92 | 0,74 |
 
 ### Velocity
+Excluindo a Sprint 0 que não houve codificação, temos (9+20+21)/3, resultando no velocity = 16.6.
 
 ### EVM
 
