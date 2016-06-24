@@ -19,6 +19,22 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 | **Total**                                            | **15** |
 
 ### Reuniões
+#### 31/05, ter (18h00 ~ 20h40)
+Faltas: Eduardo
+- Retrospectiva da sprint 1
+- Alteração das User Stories
+- Planning Poker
+
+#### 01/06, qua (09h48 ~ 10h03) 
+- Definição de pares
+- Backlog da sprint
+
+#### 02/06, qui (15h57 ~ 16h07)
+- Unit test
+- Bruno
+	- EVM e Burndown
+- Mateus A. + Gustavo
+	- Terminar test
 
 ### Papéis
 
@@ -66,3 +82,19 @@ Excluindo a Sprint 0 que não houve codificação, temos (9+20)/2, resultando no
 ![Rubocop da Sprint 2](http://lappis.unb.br/redmine/attachments/download/4265/rubocop_sprint_2.png)
 
 ### Postmortem
+#### Bom:
+- Terminar histórias
+- MDS Fluida
+- Testes passaram
+- Pairing funcionando
+
+#### Ruim:
+- Cucumber 
+- Código não refatorado
+- Utilização correta do Framework
+- Bootstrap
+
+#### Melhorias:
+- Refatoração 
+- Bootstrap
+- Acelerar Desenvolvimento
