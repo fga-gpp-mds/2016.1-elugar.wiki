@@ -84,3 +84,17 @@ Excluindo a Sprint 0 que não houve codificação, temos 9/1, resultando no velo
 ![Rubocop da Sprint 1](http://lappis.unb.br/redmine/attachments/download/4264/rubocop_sprint_1.png)
 
 ### Postmortem
+#### Bom:
+- Integração
+- Aprendizado
+- Pareamento
+
+#### Ruim:
+- Planejamento de histórias
+- Dificuldade com Testes
+- GPP distante (código)
+
+#### A Melhorar: 
+- Dojo de testes
+- Política de branches
+- Dependências de histórias
