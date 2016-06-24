@@ -20,6 +20,18 @@ A Sprint 3 tem refinar algumas das funcionalidades que já temos no eLugar, como
 | **Total**                                            | **40** |
 
 ### Reuniões
+#### 07/06, ter (18h00 ~ 18h30)
+Faltas: Eduardo e M. Furquim
+
+#### 08/06, qua (12h00 ~ 12h15)
+Faltas: Eduardo e M. Furquim
+
+#### 09/06, qui (15h50 ~ 16h00)
+Faltas: Bruno, Eduardo e M. Furquim
+
+#### 13/06, seg (12h00 ~ 12h15)
+Faltas: Eduardo, Marcos e M. Furquim
+
 
 ### Papéis
 
