@@ -47,6 +47,11 @@ Presença: Felipe, Harrison e M. Furquim
 
 ### Pareamento
 
+- Felipe + Bruno
+- Gustavo + Caio
+- Mateus A. + Eduardo
+- Harrison + Marcos
+
 ### Burndown
 
 ![Burndown da Sprint 1](http://lappis.unb.br/redmine/attachments/download/4227/Screen%20Shot%202016-06-22%20at%209.50.11%20PM.png)

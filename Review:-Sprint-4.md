@@ -28,6 +28,12 @@ A Sprint 4 tem como objetivo finalizar o projeto. Adicionaremos mais opções de
 
 ### Pareamento
 
+- Marcos + Caio
+	- Eduardo ajudou com novo parse
+- Mateus A. + Felipe
+	- M. Furquim ajudou com _Machine Learning_
+- Harrison + Gustavo
+
 ### Burndown
 
 ![Burndown da Sprint 4](http://lappis.unb.br/redmine/attachments/download/4225/Screen%20Shot%202016-06-22%20at%2010.20.16%20PM.png)

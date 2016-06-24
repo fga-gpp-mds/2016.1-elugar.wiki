@@ -28,6 +28,10 @@ A Sprint 2 tem como objetivo começar a trabalhar nas funcionalidades que acredi
 
 ### Pareamento
 
+- Harrison + Felipe
+- M. Furquim + Caio
+- Mateus A + Gustavo
+
 ### Burndown
 
 ![Burndown da Sprint 2](http://lappis.unb.br/redmine/attachments/download/4226/Screen%20Shot%202016-06-22%20at%2010.20.01%20PM.png)
