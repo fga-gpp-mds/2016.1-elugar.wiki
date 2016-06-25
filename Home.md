@@ -1,5 +1,7 @@
 ![](http://lappis.unb.br/redmine/attachments/download/3896/logo_elugar_1.3.png)
 
+[Apresentação 2ª Release](https://docs.google.com/presentation/d/1OzZvJUw0TFz2MNcRu7-IDmYFC4UlSBW_kS4GOkci9Us/edit?usp=sharing)
+
 ## O que é o eLugar?
 
 Um software open-source que tem como objetivo permitir que os usuários possam obter informações sobre uma determinada cidade ou compara-la com outra. Nosso público-alvo são pessoas que possuem o desejo de viverem em uma outra cidade, e o eLugar pretende ajuda-lo na escolha. 
